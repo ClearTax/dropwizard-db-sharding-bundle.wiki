@@ -43,3 +43,7 @@ mvn release:clean release:prepare
 ```
 mvn release:perform
 ```
+
+8. Check in [nexus repository manager](https://oss.sonatype.org/#nexus-search;quick~in.cleartax) that it got published.
+
+9. After about 30-60minutes check in [maven central](http://central.maven.org/maven2/in/cleartax/dropwizard/) whether it got published.
