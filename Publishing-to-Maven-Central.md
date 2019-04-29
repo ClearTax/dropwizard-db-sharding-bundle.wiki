@@ -1,4 +1,4 @@
-1. Signup on OSSRH: https://issues.sonatype.org/secure/Signup!default.jspa
+1. Signup on [OSSRH](https://issues.sonatype.org/secure/Signup!default.jspa)
 2. Request one of the existing members to comment on [OSSRH-43239](https://issues.sonatype.org/browse/OSSRH-43239) so that OSSRH whitelists your username for publishing to this module. You can find the name of existing members by looking for ```Username(s)``` under the ```Details``` when you open the issue link.
 3. Create a private & public GPG key pair: https://central.sonatype.org/pages/working-with-pgp-signatures.html
 4. Ask one of the existing repository creators to add you in Sonatype project.
