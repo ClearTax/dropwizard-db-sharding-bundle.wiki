@@ -1,7 +1,8 @@
 1. Signup on OSSRH: https://issues.sonatype.org/secure/Signup!default.jspa
-2. Create a private & public GPG key pair: https://central.sonatype.org/pages/working-with-pgp-signatures.html
-3. Ask one of the existing repository creators to add you in Sonatype project.
-4. Update .m2/settings.xml
+2. Request one of the existing members to comment on [OSSRH-43239](https://issues.sonatype.org/browse/OSSRH-43239) so that OSSRH whitelists your username for publishing to this module. You can find the name of existing members by looking for ```Username(s)``` under the ```Details``` when you open the issue link.
+3. Create a private & public GPG key pair: https://central.sonatype.org/pages/working-with-pgp-signatures.html
+4. Ask one of the existing repository creators to add you in Sonatype project.
+5. Update .m2/settings.xml
 ```xml
 <settings xsi:schemaLocation="http://maven.apache.org/SETTINGS/1.1.0 http://maven.apache.org/xsd/settings-1.1.0.xsd"
           xmlns="http://maven.apache.org/SETTINGS/1.1.0"
@@ -29,21 +30,21 @@
 </settings>
 ```
 
-5. Do a dry-run after committing all the changes:
+6. Do a dry-run after committing all the changes:
 ```
 mvn release:clean release:prepare -DdryRun=true
 ```
 
-6. Prepare for release:
+7. Prepare for release:
 ```
 mvn release:clean release:prepare
 ```
 
-7. Publish the release to maven central
+8. Publish the release to maven central
 ```
 mvn release:perform
 ```
 
-8. Check in [nexus repository manager](https://oss.sonatype.org/#nexus-search;quick~in.cleartax) that it got published.
+9. Check in [nexus repository manager](https://oss.sonatype.org/#nexus-search;quick~in.cleartax) that it got published.
 
-9. After about 30-60minutes check in [maven central](http://central.maven.org/maven2/in/cleartax/dropwizard/) whether it got published.
+10. After about 30-60minutes check in [maven central](http://central.maven.org/maven2/in/cleartax/dropwizard/) whether it got published.
